@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="335.0" style="-fx-background-color: #5C8001;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.java.org.readbloom.ResultsController">
+   <children>
+      <Rectangle arcHeight="37.0" arcWidth="36.0" fill="#7cb518" height="337.0" layoutX="33.0" layoutY="73.0" stroke="#7cb518" strokeType="INSIDE" width="270.0" />
+      <Ellipse fill="WHITE" layoutX="168.0" layoutY="445.0" radiusX="135.0" radiusY="63.0" stroke="#f3de2c" strokeType="INSIDE" />
+      <ImageView fx:id="Blombee" fitHeight="107.0" fitWidth="108.0" layoutX="219.0" layoutY="466.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../Pictures/BLOOMBEE(envelope).png" />
+         </image>
+      </ImageView>
+      <Button id="ContinueButton" fx:id="ContinueButton" layoutX="92.0" layoutY="529.0" mnemonicParsing="false" onAction="#continueButtonClicked" prefHeight="16.0" prefWidth="150.0" style="-fx-background-color: #FBB02D;" text="Continue" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <Label fx:id="BloomBeeMessage" alignment="CENTER" contentDisplay="CENTER" layoutX="64.0" layoutY="403.0" prefHeight="84.0" prefWidth="206.0" text="Great job completing your diagnostic test! Your results will help BloomBee create the perfect learning journey for you." textAlignment="CENTER" textFill="#5c8001" wrapText="true">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="40.0" layoutY="34.0" prefHeight="33.0" prefWidth="255.0" style="-fx-font-weight: 900; -fx-font-size: 19;" text="DIAGNOSTIC TEST RESULTS" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <ProgressIndicator fx:id="GenAv" layoutX="120.0" layoutY="176.0" minHeight="90.0" minWidth="90.0" prefHeight="161.0" prefWidth="131.0" progress="0.3" style="-fx-progress-color: #FB6107; -fx-font-weight: 900; -fx-font-size: 13; -fx-font-color: white; -fx-progress-border: gn;" />
+      <Label fx:id="PartOneScore" alignment="CENTER" layoutX="55.0" layoutY="90.0" prefHeight="26.0" prefWidth="108.0" style="-fx-font-weight: 700; -fx-border-radius: 10; -fx-border-color: yellow; -fx-padding: 5;" text="PART 1: SCORE" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="PartThreeScore" alignment="CENTER" layoutX="54.0" layoutY="128.0" prefHeight="26.0" prefWidth="108.0" style="-fx-font-weight: 700; -fx-border-radius: 10; -fx-border-color: yellow; -fx-padding: 5;" text="PART 1: SCORE" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="PartTwoScore" alignment="CENTER" layoutX="175.0" layoutY="90.0" prefHeight="26.0" prefWidth="108.0" style="-fx-font-weight: 700; -fx-border-radius: 10; -fx-border-color: yellow; -fx-padding: 5;" text="PART 1: SCORE" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="11.0" />
+         </font>
+      </Label>
+      <Label fx:id="PartFourScore" alignment="CENTER" layoutX="175.0" layoutY="128.0" prefHeight="26.0" prefWidth="108.0" style="-fx-font-weight: 700; -fx-border-radius: 10; -fx-border-color: yellow; -fx-padding: 5;" text="PART 1: SCORE" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="11.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="BadgeImage" fitHeight="208.0" fitWidth="216.0" layoutX="58.0" layoutY="162.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../Pictures/Seedling.png" />
+         </image>
+         <effect>
+            <DropShadow blurType="GAUSSIAN" height="49.07" radius="24.035" spread="0.95" width="49.07">
+               <color>
+                  <Color red="1.0" green="1.0" blue="1.0" />
+               </color>
+            </DropShadow>
+         </effect>
+      </ImageView>
+   </children>
+</AnchorPane>

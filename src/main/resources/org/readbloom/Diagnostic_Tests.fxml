@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="600.0" prefWidth="335.0" style="-fx-background-color: transparent; -fx-focus-color: transparent;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.java.org.readbloom.DIAGNOSTICTestController">
+
+   <!-- TOP HEADER -->
+   <top>
+      <HBox alignment="CENTER_LEFT" spacing="8" style="-fx-padding: 10;">
+
+         <Label fx:id="headerTitleLabel" style="-fx-font-size:16px;                       -fx-font-weight:bold;" text="Diagnostic Test" textFill="#5c8001" />
+
+         <Pane HBox.hgrow="ALWAYS" />
+
+         <Label fx:id="timerLabel" style="-fx-font-size:14px;                       -fx-font-weight:bold;                       -fx-text-fill:#D3543A;" text="Time: 30s" />
+
+      </HBox>
+   </top>
+
+   <!-- CENTER CONTENT -->
+   <center>
+      <VBox alignment="TOP_CENTER" spacing="12" style="-fx-padding: 20;">
+
+         <!-- Question Box -->
+         <VBox alignment="CENTER" prefHeight="130.0" prefWidth="295" spacing="8" style="-fx-border-color: #FB6107; -fx-border-width: 1; -fx-padding: 10;">
+
+            <Label fx:id="lessonIndicatorLabel" style="-fx-font-size: 13px;                           -fx-font-weight: bold;" text="Lesson 1 of 5 (Task 1/5)" textFill="#fb6107" />
+            <Label fx:id="passageLabel" alignment="CENTER" cacheShape="false" centerShape="false" contentDisplay="CENTER" minHeight="120.0" minWidth="250.0" prefHeight="0.0" prefWidth="250.0" scaleShape="false" style="-fx-font-weight: bold;" text="Find target uppercase letter 'B'" textAlignment="CENTER" wrapText="true" />
+            <Label fx:id="mainPromptLabel" alignment="CENTER" cacheShape="false" centerShape="false" contentDisplay="CENTER" layoutX="21.0" layoutY="48.0" minHeight="70.0" minWidth="250.0" prefHeight="0.0" prefWidth="250.0" scaleShape="false" style="-fx-font-weight: bold;" text="sdf" textAlignment="CENTER" wrapText="true" />
+
+         </VBox>
+
+         <!-- Choices -->
+         <Button fx:id="optBtn1" minWidth="275.0" onAction="#optBtn1Clicked" prefHeight="38.0" prefWidth="275.0" style="-fx-background-color: #5C8001;" text="A. D" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font></Button>
+
+         <Button fx:id="optBtn2" minWidth="275.0" onAction="#optBtn2Clicked"  prefHeight="38.0" prefWidth="275.0" style="-fx-background-color: #5C8001;" text="B. B" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font></Button>
+
+         <Button fx:id="optBtn3" minWidth="275.0" onAction="#optBtn3Clicked"  prefHeight="38.0" prefWidth="275.0" style="-fx-background-color: #5C8001;" text="C. P" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font></Button>
+
+         <Button fx:id="optBtn4" minWidth="275.0" onAction="#optBtn4Clicked"  prefHeight="38.0" prefWidth="275.0" style="-fx-background-color: #5C8001;" text="D. R" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font></Button>
+         <Button fx:id="optBtn5" layoutX="30.0" layoutY="345.0" minWidth="275.0" onAction="#optBtn5Clicked"  prefHeight="38.0" prefWidth="211.0" style="-fx-background-color: #5C8001;" text="D. R" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+         </Button>
+         <Button fx:id="NextButton" layoutX="30.0" layoutY="345.0" onAction="#nextQuestion" prefHeight="38.0" prefWidth="123.0" style="-fx-background-color: #FBB02D;" text="Next" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+         </Button>
+
+      </VBox>
+   </center>
+   <bottom>
+      <ProgressBar fx:id="ProgressBar" prefHeight="10.0" prefWidth="205.0" progress="0.0" style="-fx-border-color: #5C8001;" BorderPane.alignment="CENTER">
+         <BorderPane.margin>
+            <Insets bottom="15.0" />
+         </BorderPane.margin></ProgressBar>
+   </bottom>
+
+</BorderPane>

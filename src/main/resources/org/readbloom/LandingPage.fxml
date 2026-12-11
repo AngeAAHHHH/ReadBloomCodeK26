@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="335.0" style="-fx-background-color: #5C8001;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.java.org.readbloom.LandingPageController">
+   <children>
+      <ImageView fx:id="LogoImage" fitHeight="40.0" fitWidth="42.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../Pictures/logo.png" />
+         </image>
+      </ImageView>
+      <Ellipse fill="WHITE" layoutX="170.0" layoutY="212.0" radiusX="135.0" radiusY="122.0" stroke="#f3de2c" strokeType="INSIDE" />
+      <Button id="continueButton" fx:id="continueButton" layoutX="92.0" layoutY="470.0" mnemonicParsing="false" onAction="#continueButtonOnAction" prefHeight="16.0" prefWidth="150.0" style="-fx-background-color: #FBB02D;" text="Continue" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+      <Label fx:id="BloomBeeMessage" alignment="CENTER" contentDisplay="CENTER" layoutX="49.0" layoutY="191.0" prefHeight="53.0" prefWidth="242.0" text="I'm BloomBee, your learning companion. I'm excited to join you on your reading adventure." textAlignment="CENTER" textFill="#5c8001" wrapText="true">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <ImageView fx:id="Blombee" fitHeight="236.0" fitWidth="258.0" layoutX="50.0" layoutY="234.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../Pictures/BLOOMBEE(YEY).png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="WelcomeText" fitHeight="70.0" fitWidth="222.0" layoutX="57.0" layoutY="123.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../Pictures/TextWelcome.png" />
+         </image>
+      </ImageView>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="42.0" layoutY="56.0" prefHeight="33.0" prefWidth="255.0" text="Your account has been created successfully." textAlignment="CENTER" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

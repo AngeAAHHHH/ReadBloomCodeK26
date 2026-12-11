@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="600.0" prefWidth="335.0" style="-fx-background-image: url('/org/Pictures/MainDashBoardBg.jpg');  -fx-background-size: cover; -fx-background-position: center; -fx-background-repeat: no-repeat;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.java.org.readbloom.ReadBloomController">
+   <ImageView fx:id="Background" fitHeight="615.0" fitWidth="335.0" layoutY="2.0" opacity="0.14" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/MainDashBoardBg.jpg" />
+      </image>
+   </ImageView>
+   <top>
+      <HBox alignment="CENTER_LEFT" spacing="12.0" style="-fx-padding: 12px; -fx-border-color: #CCCCCC; -fx-border-width: 0 0 1 0;">
+         <children>
+            <Label fx:id="headerTitleLabel" style="-fx-font-weight: bold;" text="ReadBloom" textFill="#5c8001" />
+            <HBox HBox.hgrow="ALWAYS" />
+            <Label fx:id="timerLabel" style="-fx-font-weight: bold; -fx-text-fill: #b5452f;" text="Time: 30s" visible="false" />
+            <Label fx:id="headerScoreLabel" style="-fx-font-weight: bold;" text="Score: 0" textFill="#5c8001" />
+         </children>
+      </HBox>
+   </top>
+
+   <center>
+      <StackPane style="-fx-padding: 20px; ">
+
+
+         <!-- 1. START SCREEN -->
+         <VBox fx:id="startScreenPane" alignment="CENTER" spacing="16.0">
+            <children>
+               <Label style="-fx-font-size: 22px; -fx-font-weight: bold;" text="Module Assessment" textFill="#5C8001" />
+               <ImageView fx:id="currentModuleview" fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../../../../../out/production/ReadBloomCode/Pictures/Mod1.png" />
+                  </image></ImageView>
+               <Label fx:id="currentModText" text="Module 1: Letter &amp; Word Recognition. Complete the sequential curriculum." textAlignment="CENTER" textFill="#5C8001" wrapText="true" />
+               <Button fx:id="startOrContinueBtn" focusTraversable="false" maxWidth="200.0" onAction="#handleStartOrContinue" style="-fx-padding: 10px; -fx-background-color: #FBB02D;" text="Start Module" textFill="WHITE">
+                  <font>
+                     <Font name="System Bold" size="14.0" />
+                  </font></Button>
+               <Button fx:id="BckToDashboard" focusTraversable="false" layoutX="57.0" layoutY="380.0" maxWidth="200.0" onAction="#handleBackToDashboard" prefHeight="24.0" prefWidth="200.0" style="-fx-padding: 10px; -fx-background-color: #5C8001;" text="Back to Dashboard" textFill="WHITE">
+                  <font>
+                     <Font name="System Bold" size="14.0" />
+                  </font>
+               </Button>
+            </children>
+         </VBox>
+
+         <!-- 2. QUIZ SCREEN -->
+         <VBox fx:id="quizScreenPane" alignment="CENTER" spacing="14.0" visible="false">
+            <children>
+               <ImageView fx:id="currentModuleviewLesson" fitHeight="56.0" fitWidth="62.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../../../../../out/production/ReadBloomCode/Pictures/Mod1.png" />
+                  </image>
+               </ImageView>
+               <VBox alignment="CENTER" spacing="8.0" style="-fx-border-color: #F3DE2C; -fx-border-radius: 10px; -fx-background-radius: 10px; -fx-background-color: white; -fx-border-width: 4px; -fx-padding: 16px;">
+                  <children>
+                     <Label fx:id="lessonIndicatorLabel" style="-fx-font-weight: bold; -fx-font-size: 11px; -fx-text-fill: #FB6107 " text="Lesson 1 of 5" />
+                     <Label fx:id="mainPromptLabel" alignment="CENTER" style="-fx-font-weight: bold; -fx-font-size: 15px; " text="Prompt goes here..." wrapText="true" />
+                  </children>
+               </VBox>
+
+               <VBox alignment="CENTER" spacing="8.0">
+                  <children>
+                     <Button fx:id="optBtn1" focusTraversable="false" maxWidth="Infinity" onAction="#handleOption1" style="-fx-padding: 10px; -fx-background-color: #5C8001; -fx-text-fill: white; -fx-background-radius: 8px; -fx-font-weight: bold  " text="Option A" />
+                     <Button fx:id="optBtn2" focusTraversable="false" maxWidth="Infinity" onAction="#handleOption2" style="-fx-padding: 10px; -fx-background-color: #5C8001; -fx-text-fill: white; -fx-background-radius: 8px; -fx-font-weight: bold  " text="Option B" />
+                     <Button fx:id="optBtn3" focusTraversable="false" maxWidth="Infinity" onAction="#handleOption3" style="-fx-padding: 10px; -fx-background-color: #5C8001; -fx-text-fill: white; -fx-background-radius: 8px; -fx-font-weight: bold  " text="Option C" />
+                     <Button fx:id="optBtn4" focusTraversable="false" maxWidth="Infinity" onAction="#handleOption4" style="-fx-padding: 10px; -fx-background-color: #5C8001; -fx-text-fill: white; -fx-background-radius: 8px; -fx-font-weight: bold  " text="Option D" />
+                     <Button fx:id="nextBtn" onAction="#handleNextButton" prefHeight="38.0" prefWidth="123.0" style=" -fx-padding: 10px; -fx-background-color: #FBB02D; -fx-text-fill: white;" text="Next">
+                        <font>
+                           <Font name="System Bold" size="12.0" />
+                        </font>
+                     </Button>
+                  </children>
+               </VBox>
+
+               <Label fx:id="feedbackLabel" style=" -fx-font-weight: bold;" text="" />
+            </children>
+         </VBox>
+
+         <!-- 3. LESSON BREAK SCREEN -->
+         <VBox fx:id="lessonBreakPane" alignment="CENTER" spacing="16.0" visible="false">
+            <children>
+               <VBox alignment="CENTER" spacing="10.0" style="-fx-border-color: #F3DE2C; -fx-border-radius: 10px; -fx-background-radius: -fx-background-color: white; -fx-border-width: 4px; -fx-padding: 24px;">
+                  <children>
+                     <Label fx:id="breakTitleLabel" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #5C8001; " text="Lesson Complete!" />
+                     <Label fx:id="breakScoreLabel" style="-fx-font-size: 14px; " text="Current Score: 0" />
+                     <Label fx:id="breakDescLabel" text="You have successfully finished this lesson. Choose your next step." textAlignment="CENTER" wrapText="true" />
+                  </children>
+               </VBox>
+               <Button fx:id="breakContinueBtn" focusTraversable="false" maxWidth="200.0" onAction="#handleContinueFromBreak" style="-fx-padding: 10px;-fx-text-fill: #5C8001; -fx-font-weight: bold; -fx-background-color: #F3DE2C; " text="Continue to Next Lesson" />
+               <Button focusTraversable="false" maxWidth="200.0" onAction="#handleReturnToStart" style="-fx-padding: 10px;-fx-text-fill: white; -fx-font-weight: bold; -fx-background-color: #5C8001; " text="Return to Start" />
+            </children>
+         </VBox>
+
+         <!-- 4. FINAL RESULTS SCREEN -->
+         <VBox fx:id="resultsScreenPane" alignment="CENTER" spacing="20.0" visible="false">
+            <children>
+               <VBox alignment="CENTER" spacing="10.0" style="-fx-border-color: #F3DE2C; -fx-border-radius: -fx-background-radius: 10px; -fx-background-color: white; -fx-border-width: 4px; -fx-padding: 24px;">
+                  <children>
+                     <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #5C8001;" text="Module Complete!" />
+                     <Label fx:id="finalScoreLabel" style="-fx-font-size: 14px;-fx-text-fill: #FB6107; " text="Final Score: 0" />
+                     <Label text="You have successfully completed all 5 lessons in Module 1." textAlignment="CENTER" wrapText="true" />
+                  </children>
+               </VBox>
+               <Button focusTraversable="false" maxWidth="200.0" onAction="#handleReturnToStart" style="-fx-padding: 10px;-fx-text-fill: white; -fx-font-weight: bold; -fx-background-color: #5C8001; " text="Return to Start" />
+            </children>
+         </VBox>
+
+      </StackPane>
+   </center>
+
+</BorderPane>

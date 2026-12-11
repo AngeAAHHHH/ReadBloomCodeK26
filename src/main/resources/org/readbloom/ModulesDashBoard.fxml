@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="335.0" style="-fx-background-image: url('/org/Pictures/MainDashBoardBg.jpg');                    -fx-background-size: cover;                    -fx-background-position: center;                    -fx-background-repeat: no-repeat;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.java.org.readbloom.DashBoardController">
+   <ImageView fx:id="Background" fitHeight="615.0" fitWidth="335.0" layoutY="2.0" opacity="0.14" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/MainDashBoardBg.jpg" />
+      </image>
+   </ImageView>
+   <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fb6107" height="3.0" layoutX="22.0" layoutY="140.0" opacity="0.44" stroke="#fb6107" strokeType="INSIDE" width="297.0" />
+   <ImageView fx:id="BloomBee2" fitHeight="83.0" fitWidth="103.0" layoutX="237.0" layoutY="488.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/BLOOMBEE(LETTER).png" />
+      </image>
+   </ImageView>
+
+      <AnchorPane prefHeight="32.0" prefWidth="335.0" style="-fx-background-color: #5C8001;" BorderPane.alignment="CENTER">
+         <children>
+            <Label alignment="CENTER" layoutX="92.0" layoutY="7.0" prefHeight="11.0" prefWidth="152.0" text="Modules" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+         </children></AnchorPane>
+      <AnchorPane layoutY="571.0" prefHeight="31.0" prefWidth="335.0" style="-fx-background-color: #5C8001;" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="MainDashboard" layoutX="27.0" layoutY="2.0" mnemonicParsing="false" onAction="#openMainDashboard" style="-fx-background-color: #5C8001;" text="📈 DashBoard" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="11.0" />
+               </font>
+            </Button>
+            <Button fx:id="Modules" layoutX="142.0" layoutY="2.0" mnemonicParsing="false" onAction="#openModulesDashboard" style="-fx-background-color: #5C8001;" text="📚 Modules" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="11.0" />
+               </font>
+            </Button>
+            <Button fx:id="User" layoutX="246.0" layoutY="2.0" mnemonicParsing="false" onAction="#openUserDashboard" style="-fx-background-color: #5C8001;" text="👤 User" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="11.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   <ImageView fx:id="Mod1" fitHeight="56.0" fitWidth="62.0" layoutX="28.0" layoutY="76.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+   </ImageView>
+   <Button fx:id="ContinueCurrentMod" layoutX="47.0" layoutY="473.0" mnemonicParsing="false" onAction="#openCurrentModule" prefHeight="30.0" prefWidth="243.0" style="-fx-background-color: #FBB02D; -fx-border-color: white; -fx-border-radius: 5; -fx-background-radius: 5;" text="Continue with the Current Module" textFill="WHITE">
+      <font>
+         <Font name="System Bold" size="13.0" />
+      </font>
+   </Button>
+   <Label alignment="CENTER" layoutX="93.0" layoutY="50.0" prefHeight="11.0" prefWidth="152.0" text="Seedling Modules" textAlignment="CENTER" textFill="#5c8001">
+      <font>
+         <Font name="System Bold" size="12.0" />
+      </font>
+   </Label>
+   <ImageView fx:id="Mod2" fitHeight="56.0" fitWidth="62.0" layoutX="99.0" layoutY="76.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod3" fitHeight="56.0" fitWidth="62.0" layoutX="168.0" layoutY="76.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod4" fitHeight="56.0" fitWidth="62.0" layoutX="237.0" layoutY="76.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fb6107" height="3.0" layoutX="22.0" layoutY="244.0" opacity="0.44" stroke="#fb6107" strokeType="INSIDE" width="297.0" />
+   <Label alignment="CENTER" layoutX="93.0" layoutY="154.0" prefHeight="11.0" prefWidth="152.0" text="Sprout Modules" textAlignment="CENTER" textFill="#5c8001">
+      <font>
+         <Font name="System Bold" size="12.0" />
+      </font>
+   </Label>
+   <ImageView fx:id="Mod6" fitHeight="56.0" fitWidth="62.0" layoutX="99.0" layoutY="180.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod7" fitHeight="56.0" fitWidth="62.0" layoutX="168.0" layoutY="180.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod8" fitHeight="56.0" fitWidth="62.0" layoutX="237.0" layoutY="180.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod5" fitHeight="56.0" fitWidth="62.0" layoutX="28.0" layoutY="180.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fb6107" height="3.0" layoutX="22.0" layoutY="344.0" opacity="0.44" stroke="#fb6107" strokeType="INSIDE" width="297.0" />
+   <Label alignment="CENTER" layoutX="74.0" layoutY="254.0" prefHeight="18.0" prefWidth="186.0" text="Blooming Reader Modules" textAlignment="CENTER" textFill="#5c8001">
+      <font>
+         <Font name="System Bold" size="12.0" />
+      </font>
+   </Label>
+   <ImageView fx:id="Mod10" fitHeight="56.0" fitWidth="62.0" layoutX="99.0" layoutY="280.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod11" fitHeight="56.0" fitWidth="62.0" layoutX="168.0" layoutY="280.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod12" fitHeight="56.0" fitWidth="62.0" layoutX="237.0" layoutY="280.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod9" fitHeight="56.0" fitWidth="62.0" layoutX="28.0" layoutY="280.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fb6107" height="3.0" layoutX="22.0" layoutY="449.0" opacity="0.44" stroke="#fb6107" strokeType="INSIDE" width="297.0" />
+   <Label alignment="CENTER" layoutX="59.0" layoutY="359.0" prefHeight="18.0" prefWidth="228.0" text="Read Bloom Master" textAlignment="CENTER" textFill="#5c8001">
+      <font>
+         <Font name="System Bold" size="12.0" />
+      </font>
+   </Label>
+   <ImageView fx:id="Mod14" fitHeight="56.0" fitWidth="62.0" layoutX="99.0" layoutY="385.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod15" fitHeight="56.0" fitWidth="62.0" layoutX="168.0" layoutY="385.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod16" fitHeight="56.0" fitWidth="62.0" layoutX="237.0" layoutY="385.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+   <ImageView fx:id="Mod13" fitHeight="56.0" fitWidth="62.0" layoutX="28.0" layoutY="385.0" opacity="0.67" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+      <effect>
+         <ColorAdjust brightness="-0.69" contrast="-0.46" hue="0.52" saturation="-0.06" />
+      </effect>
+   </ImageView>
+
+</AnchorPane>

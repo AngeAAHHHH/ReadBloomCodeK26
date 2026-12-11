@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="335.0" style="-fx-background-image: url('/org/Pictures/MainDashBoardBg.jpg');                    -fx-background-size: cover;                    -fx-background-position: center;                    -fx-background-repeat: no-repeat;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.java.org.readbloom.DashBoardController">
+   <ImageView fx:id="Background" fitHeight="615.0" fitWidth="335.0" layoutY="2.0" opacity="0.14" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/MainDashBoardBg.jpg" />
+      </image>
+   </ImageView>
+   <Ellipse fill="WHITE" layoutX="170.0" layoutY="134.0" radiusX="88.0" radiusY="76.0" stroke="WHITE" strokeType="INSIDE">
+      <effect>
+         <DropShadow>
+            <color>
+               <Color red="1.0" green="0.6890085935592651" blue="0.3499999940395355" />
+            </color>
+         </DropShadow>
+      </effect>
+   </Ellipse>
+   <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fb6107" height="101.0" layoutX="32.0" layoutY="454.0" opacity="0.44" stroke="#fb6107" strokeType="INSIDE" width="274.0" />
+
+      <AnchorPane prefHeight="32.0" prefWidth="335.0" style="-fx-background-color: #5C8001;" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="LabelText" alignment="CENTER" layoutX="92.0" layoutY="7.0" prefHeight="11.0" prefWidth="152.0" text="DashBoard" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+         </children></AnchorPane>
+      <AnchorPane layoutY="571.0" prefHeight="31.0" prefWidth="335.0" style="-fx-background-color: #5C8001;" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="MainDashboard" layoutX="27.0" layoutY="2.0" mnemonicParsing="false" onAction="#openMainDashboard" style="-fx-background-color: #5C8001;" text="📈 DashBoard" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="11.0" />
+               </font>
+            </Button>
+            <Button fx:id="Modules" layoutX="142.0" layoutY="2.0" mnemonicParsing="false" onAction="#openModulesDashboard" style="-fx-background-color: #5C8001;" text="📚 Modules" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="11.0" />
+               </font>
+            </Button>
+            <Button fx:id="User" layoutX="246.0" layoutY="2.0" mnemonicParsing="false" onAction="#openUserDashboard" style="-fx-background-color: #5C8001;" text="👤 User" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="11.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   <ImageView fx:id="UserBadge" fitHeight="111.0" fitWidth="136.0" layoutX="112.0" layoutY="99.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Seedling.png" />
+      </image>
+   </ImageView>
+   <Label alignment="CENTER" layoutX="131.0" layoutY="472.0" prefHeight="11.0" prefWidth="152.0" text="CURRENT MODULE" textAlignment="CENTER" textFill="WHITE">
+      <font>
+         <Font name="System Bold" size="16.0" />
+      </font>
+   </Label>
+   <ProgressBar fx:id="ModuleProgress" layoutX="42.0" layoutY="247.0" prefHeight="24.0" prefWidth="252.0" progress="0.0" style="-fx-progress-color: #FBB02D;" />
+   <LineChart fx:id="WeeklyProgress" layoutX="6.0" layoutY="291.0" prefHeight="101.0" prefWidth="306.0">
+     <xAxis>
+       <CategoryAxis side="BOTTOM" />
+     </xAxis>
+     <yAxis>
+       <NumberAxis side="LEFT" />
+     </yAxis>
+   </LineChart>
+   <ImageView fx:id="CurrentMod" fitHeight="74.0" fitWidth="86.0" layoutX="46.0" layoutY="468.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/Mod1.png" />
+      </image>
+   </ImageView>
+   <Button fx:id="ContinueCurrentMod" layoutX="133.0" layoutY="505.0" mnemonicParsing="false" onAction="#openCurrentModule" prefHeight="30.0" prefWidth="152.0" style="-fx-background-color: #FBB02D; -fx-border-color: white; -fx-border-radius: 5; -fx-background-radius: 5;" text="Open" textFill="WHITE">
+      <font>
+         <Font name="System Bold" size="13.0" />
+      </font>
+   </Button>
+   <Label alignment="CENTER" layoutX="92.0" layoutY="284.0" prefHeight="11.0" prefWidth="152.0" text="Weekly Porgress" textAlignment="CENTER" textFill="#5c8001">
+      <font>
+         <Font name="System Bold" size="12.0" />
+      </font>
+   </Label>
+   <Label fx:id="AssignedModuleProgress" alignment="CENTER" layoutX="94.0" layoutY="223.0" prefHeight="11.0" prefWidth="152.0" text="Module Progress" textAlignment="CENTER" textFill="#5c8001">
+      <font>
+         <Font name="System Bold" size="12.0" />
+      </font>
+   </Label>
+   <Label fx:id="Current_Badge" alignment="CENTER" layoutX="94.0" layoutY="59.0" prefHeight="51.0" prefWidth="152.0" text="Current Badge: " textAlignment="CENTER" textFill="#5c8001">
+      <font>
+         <Font name="System Bold" size="12.0" />
+      </font>
+   </Label>
+   <ImageView fx:id="BloomBee1" fitHeight="83.0" fitWidth="86.0" layoutX="242.0" layoutY="155.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../../Pictures/BLOOMBEE(LETTER).png" />
+      </image>
+   </ImageView>
+
+</AnchorPane>
